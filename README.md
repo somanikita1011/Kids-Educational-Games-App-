@@ -3,7 +3,6 @@
 A Flutter mini project for the **UI Design – Flutter Lab**.
 A colorful, kid-friendly app with three learning games and instant feedback.
 
-**Developed by:** Nikita – B.Tech CSE (AI & ML), CMR Technical Campus, Hyderabad
 
 ## Features
 
